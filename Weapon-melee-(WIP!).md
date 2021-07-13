@@ -8,9 +8,9 @@
     SWEP.ViewModelFOV =                                --Num,First person view's FOV.
 
     --SWEP.HUD3DBone = "Bone"
-    --SWEP.HUD3DPos = Vector(,,)                              --Num,Num,Num
-    --SWEP.HUD3DAng = Angle(,,)                               --Num,Num,Num
-    --SWEP.HUD3DScale =                                       --Num,HUD'size.
+    --SWEP.HUD3DPos = Vector(,,)                       --Num,Num,Num
+    --SWEP.HUD3DAng = Angle(,,)                        --Num,Num,Num
+    --SWEP.HUD3DScale =                                --Num,HUD'size.
 
     SWEP.VElements = {}
     SWEP.WElements = {}
