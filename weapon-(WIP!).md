@@ -27,8 +27,8 @@
 
     SWEP.HoldType = ""                        --Name,see [more hold type](https://wiki.facepunch.com/gmod/Hold_Types)
 
-    SWEP.ViewModel = "Model"                   
-    SWEP.WorldModel = "Model"
+    SWEP.ViewModel = ""                       --mdl
+    SWEP.WorldModel = ""                      --mdl
     SWEP.ShowViewModel =                      --true/false
     SWEP.ShowWorldModel =                     --true/false
     SWEP.UseHands =                           --true/false
