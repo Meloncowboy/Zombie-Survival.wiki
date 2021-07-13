@@ -1,8 +1,8 @@
 # cl_init
     INC_CLIENT()
     
-    SWEP.Slot = Num                                    --武器左右順位
-    SWEP.SlotPos = Num                                 --武器上下順位
+    SWEP.Slot = Num                                         --武器左右順位
+    SWEP.SlotPos = Num                                      --武器上下順位
 
     SWEP.ViewModelFlip =                                    --true/false,used to css weapon.
     SWEP.ViewModelFOV =                                     --Num,First person view's FOV.
@@ -20,8 +20,8 @@
 # shard
     AddCSLuaFile()
 
-    SWEP.PrintName = "NAME"
-    SWEP.Description = "NAME"
+    SWEP.PrintName = ""                       --name
+    SWEP.Description = ""                     --name
 
     SWEP.Base = "weapon_zs_base"              --better to use "weapon_zs_base",if u making new gun.
 
