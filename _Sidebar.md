@@ -4,9 +4,9 @@ References
 * [Food](https://github.com/Meloncowboy/Zombie-Survival/wiki/food-(WIP!))
 * [Status](https://github.com/Meloncowboy/Zombie-Survival/wiki/Status-(WIP!))
 * [Deployment](https://github.com/Meloncowboy/Zombie-Survival/wiki/prop_xxx-(WIP!))
-* [Zombie]
-* [Skilltree]
-* [Crafting]
+* [Zombie](https://github.com/Meloncowboy/Zombie-Survival/wiki/Zombie)
+* [Skilltree](https://github.com/Meloncowboy/Zombie-Survival/wiki/Skilltree)
+* [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting)
 
 
 Guides and Tutorials
