@@ -61,7 +61,7 @@
 
     SWEP.Recoil =                                 --Num,only affect first person view
     SWEP.Pierces =                                --Num
-    SWEP.TracerName = ""                          --Name,see [more tracer](https://wiki.facepunch.com/gmod/Effects) ,u can make new tracer
+    SWEP.TracerName = ""                          --Name,see [more tracer](https://wiki.facepunch.com/gmod/Effects) in game,u can make new tracer
     SWEP.WallDivide =                             --Num,未知?
     SWEP.BounceMulti =                            --Num,跳彈倍率
     SWEP.LegDamage =                              --Num,腳傷害(跟緩速有關?)
