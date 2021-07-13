@@ -9,7 +9,7 @@ ENT.RenderGroup =                       --[about RenderGroup](https://wiki.facep
 
 ENT.m_NoNailUnfreeze = true             --true/false,
 
-ENT.NoNails = true                      --true/false,no idea,most of them is true.
+ENT.NoNails =                           --true/false,no idea,most of them is true.
 
 ENT.CanPackUp =                         --true/false,human can pick up ent by pressing "Shift" or not.
 
