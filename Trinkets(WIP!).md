@@ -3,79 +3,79 @@ Here contain all of trinkets in game
 
 Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 ## Defensive Trinkets
-### Cutlery Set.
--80% time to eat food
+### Cutlery Set
+* -80% time to eat food
 
 ### Health Package
-+10 maximum health.
+* +10 maximum health.
 
-+5% healing received.
+* +5% healing received.
 
 ### Vitality Bank
-+21 maximum health.
+* +21 maximum health.
 
-+6% healing received.
+* +6% healing received.
 
 ### Regeneration Implant
-Heals 1 health every 12 seconds provided no damage was taken recently.
+* Heals 1 health every 12 seconds provided no damage was taken recently.
 
 ### Blood Package
-+10 maximum blood armor.
+* +10 maximum blood armor.
 
 ### Blood Bank
-+30 maximum blood armor.
+* +30 maximum blood armor.
 
 ### Blood Transfusion Pack
-Generates 20 blood armor if health falls bellow 50%
+* Generates 20 blood armor if health falls bellow 50%
 
-Consumes itself on activation.
+* Consumes itself on activation.
 
 ### Kevlar Underlay
--11% melee damage taken.
+* -11% melee damage taken.
 
--11% projectile damage taken.
+* -11% projectile damage taken.
 
 ### Composite Underlay
--16% melee damage taken.
+* -16% melee damage taken.
 
--16% projectile damage taken.
+* -16% projectile damage taken.
 
 ### Antitoxin Package
--17% poison damage taken.
+* -17% poison damage taken.
 
--40% poison damage over time speed.
+* -40% poison damage over time speed.
 
 ### Hemostasis Implant
--30% bleed damage taken.
+* -30% bleed damage taken.
 
--60% bleeding speed.
+* -60% bleeding speed.
 
 ### Force Dampening Field Emitter
--33% physics impact damage taken.
+* -33% physics impact damage taken.
 
-Immune to knockdowns from props.
+* Immune to knockdowns from props.
 
-Take normal physics damage from shades.
+* Take normal physics damage from shades.
 
 ### Barbed Armor
-100% of melee damage taken reflected back to melee attackers.
+* 100% of melee damage taken reflected back to melee attackers.
 
-Additional 14 damage reflected back to melee attackers.
+* Additional 14 damage reflected back to melee attackers.
 
-Melee attackers take 14 arm damage.
+* Melee attackers take 14 arm damage.
 
--4% melee damage taken.
+* -4% melee damage taken.
 
 ### EOD Vest
--35% explosive damage taken.
+* -35% explosive damage taken.
 
--50% fire damage taken.
+* -50% fire damage taken.
 
--5% self damage taken.
+* -5% self damage taken.
 
 ## Offensive (Implants)Trinkets
 ### Targeting Visor
-+5% tighter aiming reticule.
+* +5% tighter aiming reticule.
 
 ### Targeting Unifier
 +11% tighter aiming reticule.
