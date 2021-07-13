@@ -77,7 +77,7 @@
 2.[More tracer](https://wiki.facepunch.com/gmod/Effects)
 
 
-# Specialize
+# Specialized
 It need other code in order to work
 ## shared 
 ###  Pierces from weapon_zs_seditionist.lua / weapon_zs_colossus.lua
