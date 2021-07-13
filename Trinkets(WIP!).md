@@ -2,11 +2,28 @@
 Here contain all of trinkets in game
 
 Better to search the thing you want with Ctrl + f ,it shitting your eyes.
+
+## Shortcut
+[Defensive Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#defensive-trinkets)
+
+[Offensive (Implants)Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#offensive-implantstrinkets)
+
+[Melee Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#melee-trinkets)
+
+[Performance Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#performance-trinkets)
+
+[Support Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#support-trinkets)
+
+[Special Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#special-trinkets)
+
+[Starter Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#starter-trinkets)
+
+[Boss Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#boss-trinkets)
+
 # Defensive Trinkets
 ### Cutlery Set
 * -80% time to eat food
-## Shortcut
-[Defensive Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#defensive-trinkets)
+
 ### Health Package
 * +10 maximum health.
 
@@ -186,7 +203,7 @@ Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 
 * -15% time before next unarmed strike.
 
-# performance Trinkets
+# Performance Trinkets
 ### Oxygen Tank
 
 * 10x breathing time underwater.
