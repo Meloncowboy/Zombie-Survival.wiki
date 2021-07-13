@@ -23,7 +23,7 @@
     SWEP.PrintName = ""                       --name
     SWEP.Description = ""                     --name
 
-    SWEP.Base = "weapon_zs_base"              --better to use "weapon_zs_base",if u making new gun.
+    SWEP.Base = "weapon_zs_base"              --better to use "weapon_zs_base" or other "base",if u making new gun.
 
     SWEP.ViewModel = "Model"                   
     SWEP.WorldModel = "Model"
