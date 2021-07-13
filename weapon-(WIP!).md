@@ -54,8 +54,10 @@
     SWEP.Primary.Ammo = ""                          --子彈種類:pulse.smg1.ar2.357.buctshot and more
     GAMEMODE:SetupDefaultClip(SWEP.Primary)         --未知
 
-    SWEP.ConeMax = Num                            --Num
-    SWEP.ConeMin = Num                            --Num
+    SWEP.ConeMax =                                --Num
+    SWEP.ConeMin =                                --Num
+
+    SWEP.FireAnimSpeed =                          --Num(-1 ~ 5)in sck
 
     SWEP.WalkSpeed = _                            --走路速度:SPEED_SLOWER    SPEED_SLOW        SPEED_NORMAL    SPEED_FAST        SPEEDFASTEST
     SWEP.ReloadSpeed =                            --Num
