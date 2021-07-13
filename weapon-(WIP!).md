@@ -20,10 +20,12 @@
 # shard
     AddCSLuaFile()
 
-    SWEP.PrintName = ""                       --name
-    SWEP.Description = ""                     --name
+    SWEP.PrintName = ""                       --Name
+    SWEP.Description = ""                     --Name
 
     SWEP.Base = "weapon_zs_base"              --better to use "weapon_zs_base" or other "base",if u making new gun.
+
+    SWEP.HoldType = ""                        --Name,see [more hold type](https://wiki.facepunch.com/gmod/Hold_Types)
 
     SWEP.ViewModel = "Model"                   
     SWEP.WorldModel = "Model"
