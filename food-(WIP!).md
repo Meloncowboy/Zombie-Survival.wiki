@@ -1,3 +1,4 @@
+# weapon_zs_f_.lua
     AddCSLuaFile()
 
     SWEP.Base = "weapon_zs_basefood"
