@@ -1,15 +1,20 @@
 # cl_init
-	INC_CLIENT()
+    INC_CLIENT()
 
-	SWEP.Slot =                                        --Num,left to right.
-	SWEP.SlotPos =                                     --Num,up to down.
+    SWEP.Slot =                                        --Num,left to right.
+    SWEP.SlotPos =                                     --Num,up to down.
 
-	SWEP.ViewModelFlip =                               --true/false,used to css weapon.
-	SWEP.ViewModelFOV =                                --Num,First person view's FOV.
+    SWEP.ViewModelFlip =                               --true/false,used to css weapon.
+    SWEP.ViewModelFOV =                                --Num,First person view's FOV.
 
-	SWEP.VElements = {}
-	SWEP.WElements = {}
-	SWEP.ViewModelBoneMods = {}
+    SWEP.HUD3DBone = "Bone"
+    SWEP.HUD3DPos = Vector(,,)                              --Num,Num,Num
+    SWEP.HUD3DAng = Angle(,,)                               --Num,Num,Num
+    SWEP.HUD3DScale =                                       --Num,HUD'size.
+
+    SWEP.VElements = {}
+    SWEP.WElements = {}
+    SWEP.ViewModelBoneMods = {}
 # init
     INC_SERVER()
 # shared
