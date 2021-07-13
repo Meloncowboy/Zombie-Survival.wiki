@@ -5,7 +5,8 @@ Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 # Defensive Trinkets
 ### Cutlery Set
 * -80% time to eat food
-
+## Shortcut
+[Defensive Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#defensive-trinkets)
 ### Health Package
 * +10 maximum health.
 
