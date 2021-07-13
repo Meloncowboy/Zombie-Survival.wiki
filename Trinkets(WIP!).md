@@ -1,5 +1,7 @@
 # intro
+Here contain all of trinkets in game
 
+Better to search with Ctrl + f.
 ## Defensive Trinkets
 ### Cutlery Set.
 -80% time to eat food
