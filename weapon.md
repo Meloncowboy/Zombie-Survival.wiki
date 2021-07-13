@@ -1,44 +1,43 @@
 # cl_init
+    INC_CLIENT()
+    
+    SWEP.Slot = Num                                    --武器左右順位
+    SWEP.SlotPos = Num                                 --武器上下順位
 
+    SWEP.ViewModelFlip =                                    --true/false,used to css weapon.
+    SWEP.ViewModelFOV =                                     --Num,First person view's FOV.
+
+    SWEP.HUD3DBone = "Bone"
+    SWEP.HUD3DPos = Vector(,,)                              --Num,Num,Num
+    SWEP.HUD3DAng = Angle(,,)                               --Num,Num,Num
+    SWEP.HUD3DScale =                                       --Num,HUD'size.
+
+    SWEP.VElements = {}
+    SWEP.WElements = {}
+    SWEP.ViewModelBoneMods = {}
 # init
-
+    INC_SERVER()
 # shard
     AddCSLuaFile()
 
     SWEP.PrintName = "NAME"
     SWEP.Description = "NAME"
 
-    SWEP.Slot = Num                                    --武器左右順位
-    SWEP.SlotPos = Num                                 --武器上下順位
-
-    if CLIENT then
-
-        SWEP.ViewModelFlip =                                    --true/false,used to css weapon
-        SWEP.ViewModelFOV =                                     --Nun,First person view's FOV
-
-        SWEP.HUD3DBone = "Bone"
-        SWEP.HUD3DPos = Vector(Num,Num,Num)    HUD位子
-        SWEP.HUD3DAng = Angle(Num,Num,Num)    HUD角度
-        SWEP.HUD3DScale =                                       --Num,HUD size
-
-        SWEP.VElements = {}
-        SWEP.WElements = {}
-
-    end
-
-    SWEP.Base = "weapon_zs_base"              --better to use "weapon_zs_base",if u making new gun
+    SWEP.Base = "weapon_zs_base"              --better to use "weapon_zs_base",if u making new gun.
 
     SWEP.ViewModel = "Model"                   
-    SWEP.WorldModel = "Model"                 
+    SWEP.WorldModel = "Model"
+    SWEP.ShowViewModel =                      --true/false
+    SWEP.ShowWorldModel =                     --true/false
     SWEP.UseHands =                           --true/false
-    SWEP.CSMuzzleFlashes =                    --true/false CS火光?
+    SWEP.CSMuzzleFlashes =                    --true/false,CS火光?.
 
     SWEP.Primary.Damage =                     --Num
-    SWEP.Primary.NumShots =                   --Num,how many bullet in one shot
+    SWEP.Primary.NumShots =                   --Num,how many bullet in one shot.
     SWEP.Primary.Delay =                      --Num
     SWEP.HeadshotMulti =                      --Num
-    SWEP.Primary.KnockbackScale =             --Num 擊退尺度 Seditionist only ???
-    SWEP.ReloadDelay =                        --Num換彈延遲
+    SWEP.Primary.KnockbackScale =             --Num,擊退尺度 Seditionist only ???
+    SWEP.ReloadDelay =                        --Num,換彈延遲
 
     SWEP.Primary.Sound = Sound                  
     SWEP.ReloadSound = Sound(sound)        
@@ -59,13 +58,12 @@
     SWEP.WalkSpeed = _                            --走路速度:SPEED_SLOWER    SPEED_SLOW        SPEED_NORMAL    SPEED_FAST        SPEEDFASTEST
     SWEP.ReloadSpeed =                            --Num
 
-    SWEP.Recoil =                                 --Num,only affect first person view
+    SWEP.Recoil =                                 --Num,only affect first person view.
     SWEP.Pierces =                                --Num
-    SWEP.TracerName = ""                          Name,see [more tracer](https://wiki.facepunch.com/gmod/Effects) in game,u can make new tracer
+    SWEP.TracerName = ""                          --Name,see [more tracer](https://wiki.facepunch.com/gmod/Effects) in game,u can make new tracer.
     SWEP.WallDivide =                             --Num,未知?
     SWEP.BounceMulti =                            --Num,跳彈倍率
     SWEP.LegDamage =                              --Num,腳傷害(跟緩速有關?)
-
 
     SWEP.Tier =                                   --Num
     SWEP.MaxStock =                               --Num
