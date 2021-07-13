@@ -71,7 +71,7 @@
     SWEP.IronSightsPos = Vector(,,)               --Num,Num,Num
     SWEP.IronSightsAng = Vector(,,)               --Num,Num,Num
 # Specialize
-It need other code to work
+It need other code in order to work
 ## shard 
 ###  Pierces from weapon_zs_seditionist.lua / weapon_zs_colossus.lua
 Num must be 2 or above,Num = 2 you can hit 1 zombie,Num = 3 you can hit 2 zombie and so on.
