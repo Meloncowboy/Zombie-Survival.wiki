@@ -17,7 +17,7 @@
     SWEP.ViewModelBoneMods = {}
 # init
     INC_SERVER()
-# shard
+# shared
     AddCSLuaFile()
 
     SWEP.PrintName = ""                       --Name
@@ -79,7 +79,7 @@
 
 # Specialize
 It need other code in order to work
-## shard 
+## shared 
 ###  Pierces from weapon_zs_seditionist.lua / weapon_zs_colossus.lua
 Num must be 2 or above,Num = 2 you can hit 1 zombie,Num = 3 you can hit 2 zombie and so on.
 
