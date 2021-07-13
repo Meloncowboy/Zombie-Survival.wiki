@@ -1,7 +1,7 @@
 # intro
 Here contain all of trinkets in game
 
-Better to search the thing you want with Ctrl + f ,it shitting u eyes
+Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 ## Defensive Trinkets
 ### Cutlery Set.
 -80% time to eat food
