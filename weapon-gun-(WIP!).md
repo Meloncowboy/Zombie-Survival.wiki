@@ -25,7 +25,7 @@
 
     SWEP.Base = "weapon_zs_base"              --better to use "weapon_zs_base" or other "base",if u making new gun.
 
-    SWEP.HoldType = ""                        --Name,see [more hold type](https://wiki.facepunch.com/gmod/Hold_Types).
+    SWEP.HoldType = ""                        --Name,see #1
 
     SWEP.ViewModel = ""                       --mdl
     SWEP.WorldModel = ""                      --mdl
@@ -62,7 +62,7 @@
     SWEP.WalkSpeed = _                            --走路速度:SPEED_SLOWER    SPEED_SLOW        SPEED_NORMAL    SPEED_FAST        SPEEDFASTEST
 
     SWEP.Recoil =                                 --Num ,only affect first person view.
-    SWEP.TracerName = ""                          --Name ,see [more tracer](https://wiki.facepunch.com/gmod/Effects) in game ,u can make new tracer.
+    SWEP.TracerName = ""                          --Name ,see 2# ,u can make new tracer.
     SWEP.LegDamage =                              --Num,腳傷害(跟緩速有關?)
 
     SWEP.Tier =                                   --Num
@@ -70,6 +70,13 @@
 
     SWEP.IronSightsPos = Vector(,,)               --Num,Num,Num
     SWEP.IronSightsAng = Vector(,,)               --Num,Num,Num
+## resources
+
+1.[More hold type](https://wiki.facepunch.com/gmod/Hold_Types).
+
+2.[More tracer](https://wiki.facepunch.com/gmod/Effects)
+
+
 # Specialize
 It need other code in order to work
 ## shard 
@@ -131,7 +138,7 @@ only one bounce after hit wall ,dmg = dmg x Num ,broken with SWEP.Pierces.
     end
     
 ### WallDivide from weapon_zs_longarm.lua
-bounce like above,shoot 6 bullet after bounce,but dmg = dmg / Num.
+bounce like above,shoot 6 bullet after bounce,but dmg = dmg / Num ,u can adjuct how many bullet bounce.
 
     SWEP.WallDivide =                             --Num
 
