@@ -5,7 +5,7 @@ References
 * [Status](https://github.com/Meloncowboy/Zombie-Survival/wiki/Status-(WIP!))
 * [Deployment](https://github.com/Meloncowboy/Zombie-Survival/wiki/prop_xxx-(WIP!))
 * [Zombie]
-* [skilltree]
+* [Skilltree]
 * [Crafting]
 
 
