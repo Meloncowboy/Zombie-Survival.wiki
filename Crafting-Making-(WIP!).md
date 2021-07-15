@@ -4,9 +4,9 @@ To add recipe , all thing can be done in sh_inventory.lua.
 ## Adding Component
 It making component exist but no way to get.
 
-    GM:AddInventoryItemData("" , "" , "" , "" , "" , "")     --code name , Name , description , Worldmodel , tier , stocks
+    GM:AddInventoryItemData("" , "" , "" , "" , "" , "")     --codename , Name , description , Worldmodel , tier , stocks
 
-* code name   ,can be named everything , mostly comp_xxx.
+* codename   ,can be named everything , mostly comp_xxx.
 
 * Name        ,same as above , most like Xxx.
 
@@ -35,7 +35,7 @@ adding it and then you can get something by breaking weapon or trinket
 
 * Mid : Insert component or trinket that you will see recipe in inventory by pressing alt.
 
-  same code name can only use 3 (important).
+  same codename can only use 3 (important).
 
 * right : Insert weapon.component or trinkets.
 
