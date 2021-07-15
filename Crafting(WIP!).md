@@ -33,18 +33,6 @@ Ctrl + f maybe useful
 
 ***
 
-* (T1)'Z9000' Pulse Pistol > Basic Energy Core
-
-  Basic Energy Core + (T2)'Ricochete' Magnum = (T2)'Nova Blaster' Pulse Revolver
-
-  'Nova Blaster' Pulse Revolver > Contained Energy core
-
-  Contained Energy core + (T3)'oberon' Pulse Shotgun = (T3~4)'Tithonus' charged Shotgun
-
-  'Tithonus' charged Shotgun + Gauss Frame = (T4)'Hephaestus' Tau Cannon
-
-***
-
 * (T1)'Blaster' Shotgun > Pump Action Mechanism
 
   Pump Action Mechanism + 'Splinter' Sawed-off Shotgun =(T2)'Fracture' Shotgun
@@ -56,6 +44,22 @@ Ctrl + f maybe useful
   Multi-bored Barral + (T2)'sprayer' Uzi 9mm =(T2)'Gale Storm'SMG
 
   Linear Actuator + (T2)'Gale Storm'SMG = (T3)'Proliferator' SMG
+
+***
+
+* (T4)'Jackhammer' Drum Shotgun + Electrobattery = (T3~4)'Innervator' VoltGun 
+
+  'Innervator' VoltGun > Gauss Frame
+
+* (T1)'Z9000' Pulse Pistol > Basic Energy Core
+
+  Basic Energy Core + (T2)'Ricochete' Magnum = (T2)'Nova Blaster' Pulse Revolver
+
+  'Nova Blaster' Pulse Revolver > Contained Energy core
+
+  Contained Energy core + (T3)'oberon' Pulse Shotgun = (T3~4)'Tithonus' charged Shotgun
+
+  'Tithonus' charged Shotgun + Gauss Frame = (T4)'Hephaestus' Tau Cannon
 
 # Tools
 
