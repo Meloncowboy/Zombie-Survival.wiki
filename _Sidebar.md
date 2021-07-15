@@ -2,7 +2,7 @@
 
 ***
 
-development
+# development
 * [Gun](https://github.com/Meloncowboy/Zombie-Survival/wiki/weapon-gun-(WIP!))
 * [Melee](https://github.com/Meloncowboy/Zombie-Survival/wiki/Weapon-melee-(WIP!))
 * [Food](https://github.com/Meloncowboy/Zombie-Survival/wiki/food-(WIP!))
@@ -13,13 +13,10 @@ development
 * [Skilltree](https://github.com/Meloncowboy/Zombie-Survival/wiki/Skilltree(WIP!))
 * [Zombie](https://github.com/Meloncowboy/Zombie-Survival/wiki/Zombie(WIP!))
 
-## Guides and Tutorials
+###  Guides and Tutorials
 * [SWEP Construction Kit](https://github.com/Meloncowboy/Zombie-Survival/wiki/SWEP-Construction-Kit(WIP!))
 
-References
+# References
 
 * [Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!))
 * [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting(WIP!))
-
-Guides and Tutorials
-* [SWEP Construction Kit](https://github.com/Meloncowboy/Zombie-Survival/wiki/SWEP-Construction-Kit(WIP!))
