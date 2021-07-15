@@ -1,47 +1,60 @@
 
-# T1
-* Knife > Short Blade
+# Series
+* (T1)Knife > Short Blade
 
   Short Blade + (T2)'Annabelle' Rifle = (T2)'Stabber' M1 Garand
-* 'Carrion' Impact Mine Layer > Launching Pipe
+
+***
+
+* (T3)'Onyx Rifle > Precsision Chassia
+
+  Precsision Chassia + (T4)'Quasar' Pulse rifle = (T4)'ASMD' Shock Rifle
+
+***
+
+* (1)'Carrion' Impact Mine Layer > Launching Pipe
 
 * Lead Pipe + (Trinkets)Ammo Vest = (T1)'blareduct' Zip Gun
 
   'blareduct' Zip Gun + Propane Canister =(T1)'Cinderrod' Zip Gun
 
-  (T1)'Cinderrod' Zip Gun + Launching Pipe = (T2)'Enkindler' Fire mine layer
+  'Cinderrod' Zip Gun + Launching Pipe = (T2)'Enkindler' Fire mine layer
 
-* 'Z9000' Pulse Pistol > Basic Energy Core
+***
 
-  Basic Energy Core + (T2)'Ricochete' Magnum = (T2)'Nova Blaster' Pulse Revolver
-
-  'Nova Blaster' Pulse Revolver > Contained Energy core
-
-  Contained Energy core + (T)'oberon' Pulse Shotgun = (T3~4)'Tithonus' charged Shotgun
-
-  'Tithonus' charged Shotgun + Gauss Frame = (T4)'Hephaestus' Tau Cannon
-  
-* 'Blaster' Shotgun > Pump Action Mechanism
-
-  Pump Action Mechanism + 'Splinter' Sawed-off Shotgun =(T2)'Fracture' Shotgun
-
-  'Fracture' Shotgun > Linear Actuator
-
-* 'Owens' Handgun > Multi-bored Barral
-
-  Multi-bored Barral + (T2)'sprayer' Uzi 9mm =(T2)'Gale Storm'SMG + Linear Actuator = (T3)'Proliferator' SMG
-
-* 'Stubber' Rifle > Modular Barrel
+* (T1)'Stubber' Rifle > Modular Barrel
 
   Modular Barrel + (T2)'Crossfire' Glock 3 ==(T2) 'Waraxe' Handgun
 
   'Waraxe' Handgun > Focused barral
 
   Focused barral + (T3)'Zombie Drill' Desert Eagle = (T4)'Seditionist' Handgun
-# T3
-* 縞瑪瑙 Rifle > 精準槍架
 
-  精準槍架 + 類星體 Pulse rifle =(T4)ASMD Pulse assault rifle
+***
+
+* (T1)'Z9000' Pulse Pistol > Basic Energy Core
+
+  Basic Energy Core + (T2)'Ricochete' Magnum = (T2)'Nova Blaster' Pulse Revolver
+
+  'Nova Blaster' Pulse Revolver > Contained Energy core
+
+  Contained Energy core + (T3)'oberon' Pulse Shotgun = (T3~4)'Tithonus' charged Shotgun
+
+  'Tithonus' charged Shotgun + Gauss Frame = (T4)'Hephaestus' Tau Cannon
+
+***
+
+* (T1)'Blaster' Shotgun > Pump Action Mechanism
+
+  Pump Action Mechanism + 'Splinter' Sawed-off Shotgun =(T2)'Fracture' Shotgun
+
+  'Fracture' Shotgun > Linear Actuator
+
+* (T1)'Owens' Handgun > Multi-bored Barral
+
+  Multi-bored Barral + (T2)'sprayer' Uzi 9mm =(T2)'Gale Storm'SMG
+
+  Linear Actuator + (T2)'Gale Storm'SMG = (T3)'Proliferator' SMG
 
 # Tools
 
