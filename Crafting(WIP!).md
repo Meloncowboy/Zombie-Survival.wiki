@@ -3,7 +3,14 @@
 * Knife > Short Blade
 
   Short Blade + (T2)'Annabelle' Rifle = (T2)'Stabber' M1 Garand
+* 'Carrion' Impact Mine Layer > Launching Pipe
+
 * Lead Pipe + (Trinkets)Ammo Vest = (T1)'blareduct' Zip Gun
+
+  'blareduct' Zip Gun + Propane Canister =(T1)'Cinderrod' Zip Gun
+
+  (T1)'Cinderrod' Zip Gun + Launching Pipe = (T2)'Enkindler' Fire mine layer
+
 * 'Z9000' Pulse Pistol > Basic Energy Core
 
   Basic Energy Core + (T2)'Ricochete' Magnum = (T2)'Nova Blaster' Pulse Revolver
