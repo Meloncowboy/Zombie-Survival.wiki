@@ -72,7 +72,7 @@ Ctrl + f maybe useful
 * CPU parts + (Trinkets)Maintenance Suite = (Trinkets)Control Platform
 ### Bust head
 * Bust head + (T1.Melee) Plank = (T1~2.Melee)Bust-on-a-stick 
-* Bust head + (Trinkets)Projectile Guidance = (Trinkets)Projectile Guidance Weight
+* Bust head + (Trinkets)Projectile Guidance = (Trinkets)Projectile Weight
 ### Propane Canister
 * Propane Canister + (T1)'blareduct' Zip Gun =(T1)'Cinderrod' Zip Gun
 * Propane Canister + (T2.Melee)Sledgehammer = (T?.Melee)Mega Masher
