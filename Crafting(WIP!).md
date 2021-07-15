@@ -76,7 +76,7 @@ Ctrl + f maybe useful
 ### Propane Canister
 * Propane Canister + (T1)'blareduct' Zip Gun =(T1)'Cinderrod' Zip Gun
 * Propane Canister + (T2.Melee)Sledgehammer = (T?.Melee)Mega Masher
-* Propane Canister + 玻璃瓶 = (Other)Molotov Cocktail
+* Propane Canister + Glass Bottom= (Other)Molotov Cocktail
 
 # Unused Components
 * Harpoon > Metal pole
