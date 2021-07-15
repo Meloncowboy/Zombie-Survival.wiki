@@ -1,11 +1,6 @@
 # Intro
 To add recipe , all thing can be done in sh_inventory.lua.
 
-
-
-
-
-
 ## Adding Component
 It making component exist but no way to get.
 
@@ -19,9 +14,9 @@ It making component exist but no way to get.
 
 * worldmodel  ,you can just type in mdl ,or something like "hpweles"(need to test)
 
-* tier ,it seem like only affect image and screp when you disamtle it
+* tier ,it seem like only affect image and scrap when you breakdown it
 
-* stocks ,seem like set limit you can buy on shop ,but none of one used.(need to test)
+* stocks ,seem like it set up limit you can buy from shop ,but none of one used.(need to test)
 
 ## Breakdown
 adding it and then you can get something by breaking weapon or trinket
