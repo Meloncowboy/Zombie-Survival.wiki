@@ -1,8 +1,36 @@
 
 # T1
-* Knife > Short blade
+* Knife > Short Blade
 
-  Short blade + (T2)Annabelle Rifle = (T2)M1 Rifle
+  Short Blade + (T2)'Annabelle' Rifle = (T2)'Stabber' M1 Garand
+* Lead Pipe + (Trinkets)Ammo Vest = (T1)'blareduct' Zip Gun
+* 'Z9000' Pulse Pistol > Basic Energy Core
+
+  Basic Energy Core + (T2)'Ricochete' Magnum = (T2)'Nova Blaster' Pulse Revolver
+
+  'Nova Blaster' Pulse Revolver > Contained Energy core
+
+  Contained Energy core + (T)'oberon' Pulse Shotgun = (T3~4)'Tithonus' charged Shotgun
+
+  'Tithonus' charged Shotgun + Gauss Frame = (T4)'Hephaestus' Tau Cannon
+  
+* 'Blaster' Shotgun > Pump Action Mechanism
+
+  Pump Action Mechanism + 'Splinter' Sawed-off Shotgun =(T2)'Fracture' Shotgun
+
+  'Fracture' Shotgun > Linear Actuator
+
+* 'Owens' Handgun > Multi-bored Barral
+
+  Multi-bored Barral + (T2)'sprayer' Uzi 9mm =(T2)'Gale Storm'SMG + Linear Actuator = (T3)'Proliferator' SMG
+
+* 'Stubber' Rifle > Modular Barrel
+
+  Modular Barrel + (T2)'Crossfire' Glock 3 ==(T2) 'Waraxe' Handgun
+
+  'Waraxe' Handgun > Focused barral
+
+  Focused barral + (T3)'Zombie Drill' Desert Eagle = (T4)'Seditionist' Handgun
 # T3
 * 縞瑪瑙 Rifle > 精準槍架
 
