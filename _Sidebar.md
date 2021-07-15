@@ -10,8 +10,8 @@ References
 * [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting(WIP!))
 * [Deployment](https://github.com/Meloncowboy/Zombie-Survival/wiki/prop_xxx-(WIP!))
 * [Status](https://github.com/Meloncowboy/Zombie-Survival/wiki/Status-(WIP!))
-* [Skilltree](https://github.com/Meloncowboy/Zombie-Survival/wiki/Skilltree)
-* [Zombie](https://github.com/Meloncowboy/Zombie-Survival/wiki/Zombie)
+* [Skilltree](https://github.com/Meloncowboy/Zombie-Survival/wiki/Skilltree(WIP!))
+* [Zombie](https://github.com/Meloncowboy/Zombie-Survival/wiki/Zombie(WIP!))
 
 
 
