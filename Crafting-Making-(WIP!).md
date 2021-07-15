@@ -1,5 +1,5 @@
 # Intro
-To add recipe , can the thing can be done in sh_inventory.lua.
+To add recipe , all thing can be done in sh_inventory.lua.
 
 
 
