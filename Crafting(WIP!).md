@@ -8,13 +8,11 @@ Ctrl + f maybe useful
   Short Blade + (T2)'Annabelle' Rifle = (T2)'Stabber' M1 Garand
 
 ***
-
 * (T3)'Onyx Rifle > Precsision Chassia
 
   Precsision Chassia + (T4)'Quasar' Pulse rifle = (T4)'ASMD' Shock Rifle
 
 ***
-
 * (T1)'Carrion' Impact Mine Layer > Launching Pipe
 
 * (T1)Lead Pipe + (Trinkets)Ammo Vest = (T1)'blareduct' Zip Gun
@@ -24,7 +22,6 @@ Ctrl + f maybe useful
   'Cinderrod' Zip Gun + Launching Pipe = (T2)'Enkindler' Fire mine layer
 
 ***
-
 * (T1)'Stubber' Rifle > Modular Barrel
 
   Modular Barrel + (T2)'Crossfire' Glock 3 ==(T2) 'Waraxe' Handgun
@@ -34,7 +31,6 @@ Ctrl + f maybe useful
   Focused barral + (T3)'Zombie Drill' Desert Eagle = (T4)'Seditionist' Handgun
 
 ***
-
 * (T1)'Blaster' Shotgun > Pump Action Mechanism
 
   Pump Action Mechanism + 'Splinter' Sawed-off Shotgun =(T2)'Fracture' Shotgun
@@ -48,7 +44,6 @@ Ctrl + f maybe useful
   Linear Actuator + (T2)'Gale Storm'SMG = (T3)'Proliferator' SMG
 
 ***
-
 * (T4)'Jackhammer' Drum Shotgun + Electrobattery = (T3~4)'Innervator' VoltGun 
 
   'Innervator' VoltGun > Gauss Frame
@@ -64,7 +59,6 @@ Ctrl + f maybe useful
   'Tithonus' charged Shotgun + Gauss Frame = (T4)'Hephaestus' Tau Cannon
 
 # Tools
-
 ### ElectroBattery
 * ElectroBattery + (Tools)Carpenter's Hammer = (Tools)Electrohammer
 * ElectroBattery + (Trinkets)Megnet = (Trinkets)ElectroMegnet
@@ -83,6 +77,12 @@ Ctrl + f maybe useful
 ### Bust head
 * Bust head + (T1.Melee) Plank = (T1~2.Melee)Bust-on-a-stick 
 * Bust head + (Trinkets)Projectile Guidance = (Trinkets)Projectile Weight
+
+# Trinkets
+### Ammo Bandolier
+* Ammo Bandolier + (T4)'Sweeper' Shotgun =(T4)'Gladiator' Super Shotgun
+* Ammo Bandolier + (T3)'Charon' Repeating Crossbow = (T3~4)'Avelyn' Multi Crossbow
+* Ammo Bandolier + (T4)'Barrage' Grenade launcher = (?)'Eminence' Particle Cannon
 
 # Unused Components
 * Harpoon > Metal pole
