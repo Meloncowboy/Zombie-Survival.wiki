@@ -292,13 +292,6 @@ Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 
 * +10% turret range.
 
-### Control Platform
-* +15% controllable health.
-
-* +15% controllable speed.
-
-* +20% manhack damage.
-
 ### Operations Matrix
 * +15% zapper and repair field range.
 
@@ -367,17 +360,37 @@ Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 * -7% self damage taken.
 
 ### Chemistry Set
-
 * +6% medic tool effectiveness.
 
 * +12% cloud bomb time.
 
 # Boss Trinkets
 ### Bleak Soul
-
 * Blinds and knocks zombies away when attacked.
 
 * Recharges every 35 seconds.
 
 ### Spirit Essence
 * +10% jump height.
+
+# Crafting Trinkets
+
+### Projectile Guidance
+* +25% projectile speed
+
+### Control Platform
+* +15% controllable health.
+
+* +15% controllable speed.
+
+* +20% manhack damage.
+
+### Projectile Weight
+* 50% projectile speed.
+
+* +5% projectile damage.
+
+### Electromagnet
+* Pulls ammo and weapons towards you quickly.
+
+* Must be equipped to take effect.
