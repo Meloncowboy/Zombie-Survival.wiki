@@ -1,5 +1,7 @@
 # Intro
 Ctrl + f maybe useful
+
+[Crafting Trinket](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#crafting-trinkets)
 # Series
 * (T1)Knife > Short Blade
 
