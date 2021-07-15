@@ -12,9 +12,9 @@
 
 ***
 
-* (1)'Carrion' Impact Mine Layer > Launching Pipe
+* (T1)'Carrion' Impact Mine Layer > Launching Pipe
 
-* Lead Pipe + (Trinkets)Ammo Vest = (T1)'blareduct' Zip Gun
+* (T1)Lead Pipe + (Trinkets)Ammo Vest = (T1)'blareduct' Zip Gun
 
   'blareduct' Zip Gun + Propane Canister =(T1)'Cinderrod' Zip Gun
 
