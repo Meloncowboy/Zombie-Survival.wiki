@@ -84,4 +84,10 @@ Ctrl + f maybe useful
 
 # Unused Components
 * Harpoon > Metal pole
-
+* Holographic Scope
+* Salvaged Leather
+* Gyroscope
+* Reciever
+* Pulse Spool
+* Flak Chamber
+* Heavy Launching Tube
