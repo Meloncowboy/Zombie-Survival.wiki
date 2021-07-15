@@ -12,18 +12,18 @@ It making component exist but no way to get.
 
 * description ,same as above.
 
-* worldmodel  ,you can just type in mdl ,or something like "hpweles"(need to test)
+* worldmodel  ,you can just type in mdl ,or something like "hpweles"(need to test).
 
-* tier ,it seem like only affect image and scrap when you breakdown it
+* tier ,it seem like only affect image and scrap when you breakdown it.
 
-* stocks ,seem like it set up limit you can buy from shop ,but none of one used.(need to test)
+* stocks ,seem like it set up limit you can buy from shop ,but none of one used.(need to test).
 
 ## Breakdown
-adding it and then you can get something by breaking weapon or trinket
+adding it and then you can get something by breaking weapon or trinket.
 
     GM:AddWeaponBreakdownRecipe("" , "") 
  
-* Left : Insert Weapon or trinkets you want to break down
+* Left : Insert Weapon or trinkets you want to break down.
 
 * Right : Insert trinkets or component you want to get.
 
