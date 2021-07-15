@@ -66,7 +66,7 @@ Ctrl + f maybe useful
 ### ElectroBattery
 * ElectroBattery + (Tools)Carpenter's Hammer = (Tools)Electrohammer
 * ElectroBattery + (Trinkets)Megnet = (Trinkets)ElectroMegnet
-* ElectroBattery + (T4)'Jackhammer' Drum Shotgun = (T3~4)'Innervator' VoltGun > Gauss Frame
+* ElectroBattery + (T4)'Jackhammer' Drum Shotgun = (T3~4)'Innervator' VoltGun
 ### Saw blade
 * Saw blade + (Deployment)Manhack = (Deployment)Mankack - Saw Attachment
 * Saw blade + (T4)'Zeus' Voltaic Crossbow = (T3~4)'Ripper' DiscBlade Launcher
