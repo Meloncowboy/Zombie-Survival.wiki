@@ -6,7 +6,7 @@ Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 ## Shortcut
 [Defensive Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#defensive-trinkets)
 
-[Offensive (Implants)Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#offensive-implantstrinkets)
+[Offensive Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#offensive-implantstrinkets)
 
 [Melee Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#melee-trinkets)
 
