@@ -7,7 +7,7 @@
 * [Melee](https://github.com/Meloncowboy/Zombie-Survival/wiki/Weapon-melee-(WIP!))
 * [Food](https://github.com/Meloncowboy/Zombie-Survival/wiki/food-(WIP!))
 * [Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets-Making-(WIP!))[empty]
-* [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting-Making-(WIP!))[empty]
+* [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting-Making-(WIP!))
 * [Deployment](https://github.com/Meloncowboy/Zombie-Survival/wiki/prop_xxx-(WIP!))
 * [Status](https://github.com/Meloncowboy/Zombie-Survival/wiki/Status-(WIP!))[empty]
 * [Skilltree](https://github.com/Meloncowboy/Zombie-Survival/wiki/Skilltree(WIP!))[empty]
