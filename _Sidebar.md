@@ -1,4 +1,4 @@
-* [menu](https://github.com/Meloncowboy/Zombie-Survival/wiki)
+* [MENU](https://github.com/Meloncowboy/Zombie-Survival/wiki)
 
 ***
 
