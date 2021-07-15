@@ -17,4 +17,4 @@ References
 
 
 Guides and Tutorials
-* [SWEP Construction Kit](https://github.com/Meloncowboy/Zombie-Survival/wiki/SWEP-Construction-Kit)
+* [SWEP Construction Kit](https://github.com/Meloncowboy/Zombie-Survival/wiki/SWEP-Construction-Kit(WIP!))
