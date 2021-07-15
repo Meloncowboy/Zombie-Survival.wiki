@@ -65,18 +65,18 @@ Ctrl + f maybe useful
 * ElectroBattery + (T4)'Jackhammer' Drum Shotgun = (T3~4)'Innervator' VoltGun > Gauss Frame
 ### Saw blade
 * Saw blade + (Deployment)Manhack = (Deployment)Mankack - Saw Attachment
-* Saw blade + (T4)'Zeus' Voltaic Crossbow = (T3~4)'ripper' DiscBlade Launcher
+* Saw blade + (T4)'Zeus' Voltaic Crossbow = (T3~4)'Ripper' DiscBlade Launcher
 * Saw blade + (T1.Melee)Axe = (T1~2.Melee)Sawhack
+### Propane Canister
+* Propane Canister + (T1)'blareduct' Zip Gun =(T1)'Cinderrod' Zip Gun
+* Propane Canister + (T2.Melee)Sledgehammer = (T?.Melee)Mega Masher
+* Propane Canister + Glass Bottom= (Other)Molotov Cocktail
 ### CPU parts
 * CPU parts + (Trinkets)Targeting Visor = (Trinkets)Projectile Guidance
 * CPU parts + (Trinkets)Maintenance Suite = (Trinkets)Control Platform
 ### Bust head
 * Bust head + (T1.Melee) Plank = (T1~2.Melee)Bust-on-a-stick 
 * Bust head + (Trinkets)Projectile Guidance = (Trinkets)Projectile Weight
-### Propane Canister
-* Propane Canister + (T1)'blareduct' Zip Gun =(T1)'Cinderrod' Zip Gun
-* Propane Canister + (T2.Melee)Sledgehammer = (T?.Melee)Mega Masher
-* Propane Canister + Glass Bottom= (Other)Molotov Cocktail
 
 # Unused Components
 * Harpoon > Metal pole
