@@ -15,6 +15,7 @@
 
 ###  Guides and Tutorials
 * [SWEP Construction Kit](https://github.com/Meloncowboy/Zombie-Survival/wiki/SWEP-Construction-Kit(WIP!))[empty]
+* [Purple and error](https://github.com/Meloncowboy/Zombie-Survival/wiki/Purple-block-and-error-(WIP!)) [empty]
 
 # information
 * [Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!))
