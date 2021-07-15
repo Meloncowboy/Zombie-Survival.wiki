@@ -19,7 +19,7 @@ It making component exist but no way to get.
 * stocks ,seem like it set up limit you can buy from shop ,but none of one used.(need to test).
 
 ## Breakdown
-adding it and then you can get something by breaking weapon or trinket.
+Adding it and then you can get something by breaking weapon or trinket.
 
     GM:AddWeaponBreakdownRecipe("" , "") 
  
