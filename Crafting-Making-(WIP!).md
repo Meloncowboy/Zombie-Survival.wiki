@@ -21,7 +21,7 @@ It making component exist but no way to get.
 
 * tier ,it seem like only affect image and screp when you disamtle it
 
-* stocks,seem like set limit you can buy on shop ,but none of one used.(need to test)
+* stocks ,seem like set limit you can buy on shop ,but none of one used.(need to test)
 
 ## Breakdown
 adding it and then you can get something by breaking weapon or trinket
@@ -34,10 +34,16 @@ adding it and then you can get something by breaking weapon or trinket
 
 ## Assemblile
 
-    GM.Assemblies[""]={"" , ""}  --Weapon.component or trinket ,component or trinket ,weapon.component or trinkets
+    GM.Assemblies[""]={"" , ""} 
 
 * Left : Insert Weapon.component or trinket you want to get.
 
-* Mid : Insert component or trinket that you will see recipe in inventory by pressing alt. same code name can only use 3 (important).
+* Mid : Insert component or trinket that you will see recipe in inventory by pressing alt.
+
+  same code name can only use 3 (important).
 
 * right : Insert weapon.component or trinkets.
+
+## tip
+
+* You can not get weapon by breaking down weapon
