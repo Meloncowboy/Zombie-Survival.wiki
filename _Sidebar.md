@@ -17,6 +17,5 @@
 * [SWEP Construction Kit](https://github.com/Meloncowboy/Zombie-Survival/wiki/SWEP-Construction-Kit(WIP!))
 
 # References
-
 * [Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!))
 * [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting(WIP!))
