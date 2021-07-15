@@ -44,6 +44,6 @@ adding it and then you can get something by breaking weapon or trinket
 
 * right : Insert weapon.component or trinkets.
 
-## tip
+## Tip
 
-* You can not get weapon by breaking down weapon
+* You can not get weapon by breaking down weapon.
