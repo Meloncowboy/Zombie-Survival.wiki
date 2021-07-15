@@ -8,7 +8,7 @@ Ctrl + f maybe useful
   Short Blade + (T2)'Annabelle' Rifle = (T2)'Stabber' M1 Garand
 
 ***
-* (T3)'Onyx Rifle > Precsision Chassia
+* (T3)'Onyx Rifle' > Precsision Chassia
 
   Precsision Chassia + (T4)'Quasar' Pulse rifle = (T4)'ASMD' Shock Rifle
 
