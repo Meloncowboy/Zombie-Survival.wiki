@@ -20,6 +20,8 @@ Better to search the thing you want with Ctrl + f ,it shitting your eyes.
 
 [Boss Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#boss-trinkets)
 
+[Crafting Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#crafting-trinkets)
+
 # Defensive Trinkets
 ### Cutlery Set
 * -80% time to eat food
