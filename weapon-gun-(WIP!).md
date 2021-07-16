@@ -76,6 +76,7 @@
 
 2.[More tracer](https://wiki.facepunch.com/gmod/Effects)
 
+3.[gun](https://docs.google.com/spreadsheets/d/1CtJmITS3JGhSyW9Khin8IRXKogptNY--ShcuHnE08oo/edit#gid=0)
 
 # Specialized
 It need other code in order to work
