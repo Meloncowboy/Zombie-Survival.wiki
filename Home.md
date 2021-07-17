@@ -1,6 +1,6 @@
 Welcome to the Zombie-Survival wiki!
 
-it contained programing staff,inside zombie survival gamemode,
+it contained programing staff i know,inside zombie survival gamemode,
 
 making it familiar and easy for someone to make new something.
 
