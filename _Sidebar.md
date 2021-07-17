@@ -5,7 +5,7 @@
 # development
 * [Gun](https://github.com/Meloncowboy/Zombie-Survival/wiki/weapon-gun-(WIP!))
 * [Melee](https://github.com/Meloncowboy/Zombie-Survival/wiki/Weapon-melee-(WIP!))
-* [Ammo](https://github.com/Meloncowboy/Zombie-Survival/wiki/Create-Ammo)[Empty!]
+* [Ammo](https://github.com/Meloncowboy/Zombie-Survival/wiki/Create-Ammo)
 * [Food](https://github.com/Meloncowboy/Zombie-Survival/wiki/food-(WIP!))
 * [Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets-Making-(WIP!))[Empty!]
 * [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting-Making-(WIP!))
