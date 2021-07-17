@@ -3,13 +3,13 @@
 ***
 
 # development
-* [Gun](https://github.com/Meloncowboy/Zombie-Survival/wiki/weapon-gun-(WIP!))[WIP!]
-* [Melee](https://github.com/Meloncowboy/Zombie-Survival/wiki/Weapon-melee-(WIP!))[WIP!]
+* [Gun](https://github.com/Meloncowboy/Zombie-Survival/wiki/weapon-gun-(WIP!))
+* [Melee](https://github.com/Meloncowboy/Zombie-Survival/wiki/Weapon-melee-(WIP!))
 * [Ammo](https://github.com/Meloncowboy/Zombie-Survival/wiki/Create-Ammo)[Empty!]
-* [Food](https://github.com/Meloncowboy/Zombie-Survival/wiki/food-(WIP!))[WIP!]
+* [Food](https://github.com/Meloncowboy/Zombie-Survival/wiki/food-(WIP!))
 * [Trinkets](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets-Making-(WIP!))[Empty!]
-* [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting-Making-(WIP!))[WIP!]
-* [Deployment](https://github.com/Meloncowboy/Zombie-Survival/wiki/prop_xxx-(WIP!))[WIP!]
+* [Crafting](https://github.com/Meloncowboy/Zombie-Survival/wiki/Crafting-Making-(WIP!))
+* [Deployment](https://github.com/Meloncowboy/Zombie-Survival/wiki/prop_xxx-(WIP!))
 * [Status](https://github.com/Meloncowboy/Zombie-Survival/wiki/Status-(WIP!))[Empty!]
 * [Skilltree](https://github.com/Meloncowboy/Zombie-Survival/wiki/Skilltree(WIP!))[Empty!]
 * [Zombie](https://github.com/Meloncowboy/Zombie-Survival/wiki/Zombie-Making-(WIP!))[Empty!]
