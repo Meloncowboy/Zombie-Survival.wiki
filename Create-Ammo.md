@@ -12,9 +12,9 @@ here contained
 
 # sh_options.lua
 
-    GM.AmmoCache[""] =        --ammoname,Num,how many you got in resupply.(test)
+    GM.AmmoCache[""] =        --ammoname,Num,how much you get in resupply.(other?)
 
-    GM.AmmoResupply = table.ToAssoc({""})   --it have all ammo you can get in resupply.(test)
+    GM.AmmoResupply = table.ToAssoc({""})   --adding it you will able select ammo type for resupply in inventory.
 
 # shared.lua
 
