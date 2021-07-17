@@ -24,6 +24,6 @@ here contained
 
 * You can give yourself ammo by using ulx
 
-!giveammo <Ammo Amount> <Ammo Type> <players>
+    !giveammo (Ammo Amount) (Ammo Type) (players)
 
 * Deployment need ammo too
