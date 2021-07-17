@@ -2,7 +2,7 @@
 
 here contained
 
-deployment need ammo too
+
 
     GM.AmmoNames[""] = ""     --ammoname,Name,Name which show in inventory.
 
@@ -19,3 +19,11 @@ deployment need ammo too
 # shared.lua
 
     game.AddAmmoType({name = ""})   --"foodname",this code must be inside "function GM:AddCustomAmmo()".
+
+# Tips
+
+* You can give yourself ammo by using ulx
+
+!giveammo <Ammo Amount> <Ammo Type> <players>
+
+* Deployment need ammo too
