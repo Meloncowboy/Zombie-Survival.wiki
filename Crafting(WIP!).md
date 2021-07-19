@@ -3,6 +3,11 @@ Ctrl + f maybe useful
 
 [Crafting Trinket](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#crafting-trinkets)
 # Series
+* (T1)Plank > 木材
+  木材 + (Tools)Electrohammer = (Tools).'修理棒'LV1
+  
+  進階維修材料 + (Tools).'修理棒'LV2 = (Tools).'修理棒'LV3
+***
 * (T1)Knife > Short Blade
 
   Short Blade + (T2)'Annabelle' Rifle = (T2)'Stabber' M1 Garand
@@ -71,6 +76,9 @@ Ctrl + f maybe useful
 * Propane Canister + (T1)'blareduct' Zip Gun =(T1)'Cinderrod' Zip Gun
 * Propane Canister + (T2.Melee)Sledgehammer = (T?.Melee)Mega Masher
 * Propane Canister + Glass Bottom= (Other)Molotov Cocktail
+### 維修材料
+* 維修材料 + Electrohammer = (Tools).'修理棒'LV2
+* 維修材料 + Operations Matrix = 進階維修材料
 ### CPU parts
 * CPU parts + (Trinkets)Targeting Visor = (Trinkets)Projectile Guidance
 * CPU parts + (Trinkets)Maintenance Suite = (Trinkets)Control Platform
