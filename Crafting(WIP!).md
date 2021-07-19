@@ -3,7 +3,10 @@ Ctrl + f maybe useful
 
 [Crafting Trinket](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#crafting-trinkets)
 # Series
+# (Trinkets)雜技演員 + (T2)'彈射' 馬格南左輪 = (T2)'開拓者'雙槍
+### 
 * (T1)Plank > 木材
+
   木材 + (Tools)Electrohammer = (Tools).'修理棒'LV1
   
   進階維修材料 + (Tools).'修理棒'LV2 = (Tools).'修理棒'LV3
@@ -16,6 +19,8 @@ Ctrl + f maybe useful
 * (T3)'Onyx Rifle' > Precsision Chassia
 
   Precsision Chassia + (T4)'Quasar' Pulse rifle = (T4)'ASMD' Shock Rifle
+
+  Precsision Chassia + (T2)'帕梅拉'射手步槍 = (T3)'鐵針'軌道砲
 
 ***
 * (T1)'Carrion' Impact Mine Layer > Launching Pipe
