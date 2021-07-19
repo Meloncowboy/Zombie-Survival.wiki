@@ -8,6 +8,8 @@ Ctrl + f maybe useful
 * (T1)Plank > 木材
 
   木材 + (Tools)Electrohammer = (Tools).'修理棒'LV1
+
+  維修材料 + Electrohammer = (Tools).'修理棒'LV2
   
   進階維修材料 + (Tools).'修理棒'LV2 = (Tools).'修理棒'LV3
 ***
