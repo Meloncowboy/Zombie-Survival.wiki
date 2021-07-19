@@ -7,9 +7,9 @@ Ctrl + f maybe useful
 ### 
 * (T1)Plank > 木材
 
-  木材 + (Tools)Electrohammer = (Tools).'修理棒'LV1
+  木材 + (Tools)Electrohammer = (Tools)'修理棒'LV1
 
-  維修材料 + Electrohammer = (Tools).'修理棒'LV2
+  維修材料 + '修理棒'LV1 = (Tools).'修理棒'LV2
   
   進階維修材料 + (Tools).'修理棒'LV2 = (Tools).'修理棒'LV3
 ***
@@ -84,7 +84,7 @@ Ctrl + f maybe useful
 * Propane Canister + (T2.Melee)Sledgehammer = (T?.Melee)Mega Masher
 * Propane Canister + Glass Bottom= (Other)Molotov Cocktail
 ### 維修材料
-* 維修材料 + Electrohammer = (Tools).'修理棒'LV2
+* 維修材料 + Electrohammer = (Tools)'修理棒'LV1
 * 維修材料 + Operations Matrix = 進階維修材料
 ### CPU parts
 * CPU parts + (Trinkets)Targeting Visor = (Trinkets)Projectile Guidance
