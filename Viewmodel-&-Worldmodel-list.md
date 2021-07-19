@@ -1,29 +1,29 @@
 # Half Life 2
-    models/weapons/c_irifle.mdl	models/weapons/w_irifle.mdl	Pulse-Rifle
+	models/weapons/c_irifle.mdl	models/weapons/w_irifle.mdl		Pulse-Rifle
 
-    models/weapons/c_bugbait.mdl	models/weapons/w_bugbait.mdl	Bugbait
+	models/weapons/c_bugbait.mdl	models/weapons/w_bugbait.mdl		Bugbait
 
-    models/weapons/c_crossbow.mdl	models/weapons/w_crossbow.mdl	Crossbow
+	models/weapons/c_crossbow.mdl	models/weapons/w_crossbow.mdl		Crossbow
 
-    models/weapons/c_crowbar.mdl	models/weapons/w_crowbar.mdl	Crowbar
+	models/weapons/c_crowbar.mdl	models/weapons/w_crowbar.mdl		Crowbar
 
-    models/weapons/c_grenade.mdl	models/weapons/w_grenade.mdl	Grenade
+	models/weapons/c_grenade.mdl	models/weapons/w_grenade.mdl		Grenade
 
-    models/weapons/c_physcannon.mdl	models/weapons/w_Physics.mdl	Gravity Gun
+	models/weapons/c_physcannon.mdl	models/weapons/w_Physics.mdl		Gravity Gun
 
-    models/weapons/c_pistol.mdl	models/weapons/w_pistol.mdl	9mm Pistol
+	models/weapons/c_pistol.mdl	models/weapons/w_pistol.mdl		9mm Pistol
 
-    models/weapons/c_rpg.mdl	models/weapons/w_rocket_launcher.mdl	RPG
+	models/weapons/c_rpg.mdl	models/weapons/w_rocket_launcher.mdl	RPG
 
-    models/weapons/c_shotgun.mdl	models/weapons/w_shotgun.mdl	Shotgun
+	models/weapons/c_shotgun.mdl	models/weapons/w_shotgun.mdl		Shotgun
 
-    models/weapons/c_slam.mdl	models/weapons/w_slam.mdl	S.L.A.M
+	models/weapons/c_slam.mdl	models/weapons/w_slam.mdl		S.L.A.M
 
-    models/weapons/c_smg1.mdl	models/weapons/w_smg1.mdl	SMG
+	models/weapons/c_smg1.mdl	models/weapons/w_smg1.mdl		SMG
 
-    models/weapons/c_stunstick.mdl	models/weapons/w_stunbaton.mdl	Stunstick
+	models/weapons/c_stunstick.mdl	models/weapons/w_stunbaton.mdl		Stunstick
 # Garry's Mod
-	models/weapons/c_arms.mdl		none	Fists
+	models/weapons/c_arms.mdl		none				Fists
 
 	models/weapons/c_medkit.mdl		models/weapons/w_medkit.mdl	Medkit
 
