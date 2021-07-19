@@ -3,7 +3,7 @@ Ctrl + f maybe useful
 
 [Crafting Trinket](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#crafting-trinkets)
 # Series
-# (Trinkets)雜技演員 + (T2)'彈射' 馬格南左輪 = (T2)'開拓者'雙槍
+* (Trinkets)雜技演員 + (T2)'彈射' 馬格南左輪 = (T2)'開拓者'雙槍
 ### 
 * (T1)Plank > 木材
 
@@ -100,7 +100,7 @@ Ctrl + f maybe useful
 * Ammo Bandolier + (T4)'Barrage' Grenade launcher = (?)'Eminence' Particle Cannon
 
 # Unused Components
-* Harpoon > Metal pole
+* (T2.Melee)Harpoon > Metal pole
 * Holographic Scope
 * Salvaged Leather
 * Gyroscope
