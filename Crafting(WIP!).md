@@ -4,7 +4,7 @@ Ctrl + f maybe useful
 [Crafting Trinket](https://github.com/Meloncowboy/Zombie-Survival/wiki/Trinkets(WIP!)#crafting-trinkets)
 # Series
 * (Trinkets)雜技演員 + (T2)'彈射' 馬格南左輪 = (T2)'開拓者'雙槍
-### 
+***
 * (T1)Plank > 木材
 
   木材 + (Tools)Electrohammer = (Tools)'修理棒'LV1
