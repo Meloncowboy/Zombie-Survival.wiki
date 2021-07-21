@@ -2,8 +2,8 @@
 * resupply box
 * weapon remantler
 * message beacon
-* camear
-* camear tv
+* camera
+* camera tv
 
 * repair field meitter
 * zapper
